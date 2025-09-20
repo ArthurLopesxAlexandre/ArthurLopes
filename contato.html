@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Contato - AutoShow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Entre em Contato com o AutoShow</h1>
+  <p>Preencha o formulário abaixo e entraremos em contato em breve:</p>
+
+  <!-- Formulário -->
+  <form action="cadastro.html" method="GET">
+    <label for="nome">Nome:</label><br>
+    <input type="text" id="nome" name="nome" required><br><br>
+
+    <label for="email">E-mail:</label><br>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <label for="mensagem">Fale mais sobre o filme que você gosta:</label><br>
+    <textarea id="mensagem" name="mensagem" rows="4" cols="40" required></textarea><br><br>
+
+       
+    <fieldset>
+        <legend> Perguntas de múltipla escolha:</legend>
+        
+        <p>Qual é a seu filme preferido?</p>
+  
+        <!-- Opções de resposta, cada uma com um botão de rádio. Quando o formulário é enviado, caso a opção selecionada seja a azul, será enviado como value="Azul".-->
+        <input type="radio" id="opcao1" name="cor_favorita" value="Azul" />
+        <label for="opcao1">Gente grande </label><br />
+  
+        <input type="radio" id="opcao2" name="cor_favorita" value="Vermelho" />
+        <label for="opcao2">A freira</label><br />
+  
+        <input type="radio" id="opcao3" name="cor_favorita" value="Verde" />
+        <label for="opcao3">Se beber não case</label><br />
+  
+        <input type="radio" id="opcao4" name="cor_favorita" value="Amarelo" />
+        <label for="opcao4">Panico no lado</label><br />
+  
+        <input type="radio" id="opcao5" name="cor_favorita" value="Roxo" />
+        <label for="opcao5">Todo mundo em panico</label><br /><br />
+    </fieldset>
+
+    <input type="submit" value="Enviar">
+  </form>
+
+  <br>
+  <a href="index.html">Voltar para a página inicial</a>
+</body>
+</html>
